@@ -8,7 +8,7 @@
  * @description: Optimize.js is a Javascript Library for optimizing images and backgrounds.
  * @author: Mark Topper
  * @email: mail@webman.io
- * @twitter: webmanio
+ * @twitter: marktopper
  * @website: https://github.com/marktopper/Optimize.js
  *
  **/
